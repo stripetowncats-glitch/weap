@@ -1,0 +1,8 @@
+# Maximum weapon level. Each player kill adds one level.
+max-level: 30
+# Additional attack damage added per weapon level (1.0 = half a heart).
+damage-per-level: 0.5
+# Rolling animation duration in ticks (20 ticks = 1 second).
+roll-duration-ticks: 60
+# Give the assigned weapon again on respawn if it is missing.
+restore-on-respawn: true
